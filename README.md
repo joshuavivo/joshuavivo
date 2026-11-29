@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and make it safe." width="100%">
+<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts." width="100%">
 </picture>
 </p>
 
@@ -14,7 +14,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=3fb68b"><img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-f6f4ef?style=for-the-badge&logo=cloudflare&logoColor=1f8a70"></picture>
 </p>
 
-I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). People bring me a web app that already has real users and real money moving through it, and I keep it running while I make the risky parts safe.
+I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). People bring me a web app that already has real users and real money moving through it, and I keep it running while I harden the risky parts.
 
 Open to full-time roles and contract work · [josh@shadowvivo.com](mailto:josh@shadowvivo.com) · [shadowvivo.com](https://shadowvivo.com)
 
