@@ -18,7 +18,7 @@ I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shado
 
 Open to full-time roles and contract work · [josh@shadowvivo.com](mailto:josh@shadowvivo.com) · [shadowvivo.com](https://shadowvivo.com)
 
-**Track record:** Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)) · one client hired me five times in a row: a live-app takeover, then retainer work after launch · a fix merged upstream in [postgres.js](https://github.com/porsager/postgres/pull/1345) · a payments library on [npm](https://www.npmjs.com/package/exactly-once-webhooks), published with provenance
+**Track record:** Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)) · one client hired me five times in a row: a live-app takeover, then retainer work after launch · fixes merged upstream in [postgres.js](https://github.com/porsager/postgres/pull/1345) and [pgqueuer](https://github.com/janbjorge/pgqueuer/pull/1165) · a payments library on [npm](https://www.npmjs.com/package/exactly-once-webhooks), published with provenance
 
 ## What I do
 
@@ -61,6 +61,8 @@ Each is small, tested, CI-green, and documents its own limits (in a `DESIGN.md` 
 ## Work in other projects
 
 - **[porsager/postgres #1345](https://github.com/porsager/postgres/pull/1345)** (merged): a `sql.begin` or `sql.reserve` still waiting for a connection can now be cancelled.
+- **[janbjorge/pgqueuer #1165](https://github.com/janbjorge/pgqueuer/pull/1165)** (merged): the queue manager now retries a lost health probe before failing the listener.
+- **Reviewed and tested on a real Postgres before merge:** postgres.js [#1331](https://github.com/porsager/postgres/pull/1331) (a cursor that rejects when its connection closes; my check led to a third test for the socket-drop path) and [#1336](https://github.com/porsager/postgres/pull/1336) (`cancel_timeout` on a queued `sql.batch`).
 
 ## About this profile
 
