@@ -62,7 +62,9 @@ Each is small, tested, CI-green, and documents its own limits (in a `DESIGN.md` 
 
 - **[porsager/postgres #1345](https://github.com/porsager/postgres/pull/1345)** (merged): a `sql.begin` or `sql.reserve` still waiting for a connection can now be cancelled.
 - **[janbjorge/pgqueuer #1165](https://github.com/janbjorge/pgqueuer/pull/1165)** (merged): the queue manager now retries a lost health probe before failing the listener.
-- **Tested on a real Postgres before merge:** postgres.js [#1331](https://github.com/porsager/postgres/pull/1331) (a cursor that used to end silently when its connection closed now throws; my check on the socket-drop path got a third test added) and [#1336](https://github.com/porsager/postgres/pull/1336) (`cancel_timeout` now applies to a queued `sql.batch`).
+- **[porsager/postgres #1359](https://github.com/porsager/postgres/pull/1359)** (merged Nov 29, in 4.2.0): `unlisten()` no longer rejects with a raw connect error while the listener connection is down. The maintainer followed it with a broader fix that replaced my one-line change in the same release; my test for refused connections is in 4.2.0.
+- **[janbjorge/pgqueuer #1225](https://github.com/janbjorge/pgqueuer/pull/1225)** (merged Nov 30): adds a lock around adding and removing listeners in the psycopg driver, which closes my issue [#1224](https://github.com/janbjorge/pgqueuer/issues/1224).
+- **Tested on a real Postgres before merge:** postgres.js [#1331](https://github.com/porsager/postgres/pull/1331) (a cursor that used to end silently when its connection closed now throws; my check on the socket-drop path got a third test added), [#1336](https://github.com/porsager/postgres/pull/1336) (`cancel_timeout` now applies to a queued `sql.batch`) and [#1352](https://github.com/porsager/postgres/pull/1352) (the type load is retried when its connection is terminated). Those three are other people's pull requests.
 
 ## About this profile
 
