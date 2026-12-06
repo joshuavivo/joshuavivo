@@ -56,7 +56,7 @@ Build agents that keep a human in the loop for anything that changes something.
 <tr><td><a href="https://github.com/joshuavivo/webhook-crm-alert">webhook-crm-alert</a></td><td>Payment webhook → CRM → chat alert, built for the failure cases: bad signatures, duplicates, retries and a dead-letter record.</td></tr>
 </table>
 
-Each is small, tested, CI-green, and documents its own limits (in a `DESIGN.md` or a Limits section).
+I built these this fall to show how I work: written with AI coding tools, held to tests and CI, and each one documents its own limits (in a `DESIGN.md` or a Limits section). The merged PRs above are in other people's projects.
 
 ## Work in other projects
 
