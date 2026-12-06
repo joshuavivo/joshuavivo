@@ -18,7 +18,7 @@ I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shado
 
 Open to full-time roles and contract work · [josh@shadowvivo.com](mailto:josh@shadowvivo.com) · [shadowvivo.com](https://shadowvivo.com)
 
-**Track record:** Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)) · one client hired me five times in a row: a live-app takeover, then retainer work after launch · a fix merged upstream in [postgres.js](https://github.com/porsager/postgres/pull/1345) and one in [pgqueuer](https://github.com/janbjorge/pgqueuer/pull/1165) · a payments library on [npm](https://www.npmjs.com/package/exactly-once-webhooks), published with provenance
+**Track record:** Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)) · one client hired me five times in a row: a live-app takeover, then retainer work after launch · four pull requests merged upstream, two in [postgres.js](https://github.com/porsager/postgres/pull/1345) and two in [pgqueuer](https://github.com/janbjorge/pgqueuer/pull/1165) · a bug I reported is fixed and credited in a merged [psycopg](https://github.com/psycopg/psycopg/commit/7719a0d5) commit · a payments library on [npm](https://www.npmjs.com/package/exactly-once-webhooks), published with provenance
 
 ## What I do
 
@@ -64,7 +64,11 @@ Each is small, tested, CI-green, and documents its own limits (in a `DESIGN.md` 
 - **[janbjorge/pgqueuer #1165](https://github.com/janbjorge/pgqueuer/pull/1165)** (merged): the queue manager now retries a lost health probe before failing the listener.
 - **[porsager/postgres #1359](https://github.com/porsager/postgres/pull/1359)** (merged Nov 29, in 4.2.0): `unlisten()` no longer rejects with a raw connect error while the listener connection is down. The maintainer followed it with a broader fix that replaced my one-line change in the same release; my test for refused connections is in 4.2.0.
 - **[janbjorge/pgqueuer #1225](https://github.com/janbjorge/pgqueuer/pull/1225)** (merged Nov 30): adds a lock around adding and removing listeners in the psycopg driver, which closes my issue [#1224](https://github.com/janbjorge/pgqueuer/issues/1224).
-- **Tested on a real Postgres before merge:** postgres.js [#1331](https://github.com/porsager/postgres/pull/1331) (a cursor that used to end silently when its connection closed now throws; my check on the socket-drop path got a third test added), [#1336](https://github.com/porsager/postgres/pull/1336) (`cancel_timeout` now applies to a queued `sql.batch`) and [#1352](https://github.com/porsager/postgres/pull/1352) (the type load is retried when its connection is terminated). Those three are other people's pull requests.
+- **Bug report on [psycopg/psycopg #1467](https://github.com/psycopg/psycopg/pull/1467)** (someone else's pull request, merged Dec 4): testing this pool fix, I found that a cancellation while `check()` closed an expired connection still lost the connections not checked yet. The author fixed it with a test, and that commit, [7719a0d5](https://github.com/psycopg/psycopg/commit/7719a0d5), says "Reported by @joshuavivo in #1467."
+- **Tested on a real Postgres before merge (other people's pull requests):** postgres.js [#1331](https://github.com/porsager/postgres/pull/1331) (a cursor that used to end silently when its connection closed now throws; my check on the socket-drop path got a third test added), [#1336](https://github.com/porsager/postgres/pull/1336) (`cancel_timeout` now applies to a queued `sql.batch`) and [#1352](https://github.com/porsager/postgres/pull/1352) (the type load is retried when its connection is terminated).
+- **Same for three psycopg pool fixes (other people's pull requests):** [#1481](https://github.com/psycopg/psycopg/pull/1481) (the wait event after a cancelled `wait()`) and [#1488](https://github.com/psycopg/psycopg/pull/1488) (`resize()` overshooting `max_size`) merged with the pool code I tested. [#1507](https://github.com/psycopg/psycopg/pull/1507) (cancelled pool workers) was reworked by the maintainer after my tests, so what I tested there is an earlier version.
+
+I run these upstream checks with Claude, and each of my comments says so.
 
 ## About this profile
 
