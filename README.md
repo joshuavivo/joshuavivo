@@ -60,6 +60,8 @@ I built these this fall to show how I work: written with AI coding tools, held t
 
 ## Work in other projects
 
+**Run them yourself:** each of the four merged pull requests below has a script in [postgres-repro-cases](https://github.com/joshuavivo/postgres-repro-cases). Run it on the version before the change and again on the version after. You need your own Postgres server.
+
 - **[porsager/postgres #1345](https://github.com/porsager/postgres/pull/1345)** (merged): a `sql.begin` or `sql.reserve` still waiting for a connection can now be cancelled.
 - **[janbjorge/pgqueuer #1165](https://github.com/janbjorge/pgqueuer/pull/1165)** (merged): the queue manager now retries a lost health probe before failing the listener.
 - **[porsager/postgres #1359](https://github.com/porsager/postgres/pull/1359)** (merged Nov 29, in 4.2.0): `unlisten()` no longer rejects with a raw connect error while the listener connection is down. The maintainer followed it with a broader fix that replaced my one-line change in the same release; my test for refused connections is in 4.2.0.
