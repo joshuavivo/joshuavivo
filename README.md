@@ -18,7 +18,7 @@ I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shado
 
 Open to full-time roles and contract work · [josh@shadowvivo.com](mailto:josh@shadowvivo.com) · [shadowvivo.com](https://shadowvivo.com)
 
-**Track record:** Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)) · one client hired me five times in a row: a live-app takeover, then retainer work after launch · four pull requests merged upstream, two in [postgres.js](https://github.com/porsager/postgres/pull/1345) and two in [pgqueuer](https://github.com/janbjorge/pgqueuer/pull/1165) · a bug I reported is fixed and credited in a merged [psycopg](https://github.com/psycopg/psycopg/commit/7719a0d5) commit · a payments library on [npm](https://www.npmjs.com/package/exactly-once-webhooks), published with provenance
+**Track record:** Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)) · one client hired me five times in a row: a live-app takeover, then retainer work after launch · four pull requests merged upstream, two in [postgres.js](https://github.com/porsager/postgres/pull/1345) and two in [pgqueuer](https://github.com/janbjorge/pgqueuer/pull/1165) · a bug I reported is fixed and credited in a merged [psycopg](https://github.com/psycopg/psycopg/commit/7719a0d5) commit · two packages on npm: [exactly-once-webhooks](https://www.npmjs.com/package/exactly-once-webhooks) (payments library, published with provenance) and [pg-fault-proxy](https://www.npmjs.com/package/pg-fault-proxy) (Postgres fault-testing proxy)
 
 ## What I do
 
@@ -46,6 +46,8 @@ Build agents that keep a human in the loop for anything that changes something.
 **[exactly-once-webhooks](https://github.com/joshuavivo/exactly-once-webhooks)** — process a payment webhook once, even when the provider delivers it twice or two copies race. On npm, published with provenance: `npm install exactly-once-webhooks`. Postgres, Redis and in-memory stores all held to one shared contract test, no runtime dependencies, the double-credit race proven by a test. Its [DESIGN.md](https://github.com/joshuavivo/exactly-once-webhooks/blob/main/DESIGN.md#alternatives-and-why-this-design-doesnt-use-them) says why it doesn't use check-then-insert, advisory locks or SERIALIZABLE retries.
 
 **Start here:** its [payment-path example](https://github.com/joshuavivo/exactly-once-webhooks/tree/main/examples/payment-path) is the whole path in one place: signature check → exactly once → an append-only ledger row in the same Postgres transaction → dead letter, with a test for each step. `node examples/payment-path/demo.ts` runs it.
+
+**[pg-fault-proxy](https://github.com/joshuavivo/pg-fault-proxy)** — a proxy that sits between a test and Postgres and breaks the connection on purpose: refuse it, go silent, cut it, delay it, stall it after a set number of bytes, or act on a chosen protocol message. On npm since December 2026: `npm install --save-dev pg-fault-proxy`. No runtime dependencies, tested on macOS and on Linux CI; its README lists its limits.
 
 ## More samples
 
