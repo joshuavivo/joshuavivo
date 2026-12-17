@@ -54,6 +54,7 @@ Build agents that keep a human in the loop for anything that changes something.
 <table>
 <tr><td><a href="https://github.com/joshuavivo/ai-built-app-teardown">ai-built-app-teardown</a></td><td>A fictional AI-built app, audited: nine vulnerabilities, each with an exploit test that proves it and a fix that closes it.</td></tr>
 <tr><td><a href="https://github.com/joshuavivo/agent-permission-gate">agent-permission-gate</a></td><td>A gate between an AI agent and its tools: reads run, writes wait for a person, and an agent that obeys injected text still can't approve one (tested; see Limits).</td></tr>
+<tr><td><a href="https://github.com/joshuavivo/crew-demo">crew-demo</a></td><td>A small multi-agent demo on a fictional company: a lead agent plans, three specialists follow written skills, and nothing is sent until an approval step passes. It runs on a scripted model by default; its README says so.</td></tr>
 <tr><td><a href="https://github.com/joshuavivo/append-only-ledger">append-only-ledger</a></td><td>A payments ledger where rows are never edited: database triggers block updates and deletes, corrections are reversal rows, and a hash chain catches tampering.</td></tr>
 <tr><td><a href="https://github.com/joshuavivo/webhook-crm-alert">webhook-crm-alert</a></td><td>Payment webhook → CRM → chat alert, built for the failure cases: bad signatures, duplicates, retries and a dead-letter record.</td></tr>
 </table>
@@ -81,7 +82,7 @@ I run these upstream checks with Claude, and each of my comments says so.
 
 Client work stays private, so the public history here starts in November 2026. The samples above show how I build: I design and direct them, AI coding tools (mainly Claude) write much of the code fast, and tests, CI and review hold it to the design.
 
-Proof you can check: the live site I run, [shadowvivo.com](https://shadowvivo.com), and a working demo of the support portal I built, [shadowvivo.com/support-demo](https://shadowvivo.com/support-demo/). Client reviews: [my Upwork profile](https://www.upwork.com/freelancers/joshuav68).
+Proof you can check: the live site I run, [shadowvivo.com](https://shadowvivo.com); a working demo of the support portal I built, [shadowvivo.com/support-demo](https://shadowvivo.com/support-demo/); and live AI demos you can try without signing up, [app.shadowvivo.com/ai](https://app.shadowvivo.com/ai): an agent that calls tools, cited answers from a small document set, and a draft-critique-refine chain. Client reviews: [my Upwork profile](https://www.upwork.com/freelancers/joshuav68).
 
 <p align="center">
 <a href="https://shadowvivo.com"><img alt="shadowvivo.com" src="https://img.shields.io/badge/shadowvivo.com-1f8a70?style=for-the-badge"></a>
