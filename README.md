@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts." width="100%">
+<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts. Agent tooling, payments, auth and data." width="100%">
 </picture>
 </p>
 
@@ -14,7 +14,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=3fb68b"><img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-f6f4ef?style=for-the-badge&logo=cloudflare&logoColor=1f8a70"></picture>
 </p>
 
-I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). People bring me a web app that already has real users and real money moving through it, and I keep it running while I harden the risky parts.
+I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). I build agent tooling that keeps a person in the loop for any tool marked as a write. People also bring me a web app that already has real users and real money moving through it, and I keep it running while I harden the risky parts.
 
 Fixed-price Postgres and payments reliability review: [shadowvivo.com/reliability-review](https://shadowvivo.com/reliability-review/) · [sample report](https://github.com/joshuavivo/reliability-review-sample) · [josh@shadowvivo.com](mailto:josh@shadowvivo.com)
 
@@ -25,9 +25,9 @@ Fixed-price Postgres and payments reliability review: [shadowvivo.com/reliabilit
 
 ## What I do
 
+**Agent tooling:** agents that keep a person in the loop for any tool marked as a write.<br>
 **Takeovers:** inherit a production app with real users and payments, keep it up, then own it end to end.<br>
-**Hardening:** payment ledgers, credential rotation, access control and personal data.<br>
-**Agent tooling:** agents that keep a person in the loop for anything that changes something.
+**Hardening:** payment ledgers, credential rotation, access control and personal data.
 
 <table>
 <tr><td><code>money</code></td><td>Append-only. A correction is a reversal row, never an edit.</td></tr>
