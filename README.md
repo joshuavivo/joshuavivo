@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts. Agent tooling, payments, auth and data." width="100%">
+<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts. Payments, auth, data and AI agents." width="100%">
 </picture>
 </p>
 
@@ -14,20 +14,20 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=3fb68b"><img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-f6f4ef?style=for-the-badge&logo=cloudflare&logoColor=1f8a70"></picture>
 </p>
 
-I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). I build agent tooling that keeps a person in the loop for any tool marked as a write. People also bring me a web app that already has real users and real money moving through it, and I keep it running while I harden the risky parts.
+I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). People bring me a web app that already has real users and real money moving through it, and I keep it running while I harden the risky parts. I also build AI agents that can look things up on their own but wait for a person before a tool that changes something runs.
 
 Fixed-price Postgres and payments reliability review: [shadowvivo.com/reliability-review](https://shadowvivo.com/reliability-review/) · [sample report](https://github.com/joshuavivo/reliability-review-sample) · [josh@shadowvivo.com](mailto:josh@shadowvivo.com)
 
 **Track record**
 - Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)); one client hired me five times in a row, from a live-app takeover to retainer work after launch
-- Nine pull requests merged in other people's projects (code and docs): postgres.js, pgqueuer, graphile/worker and python-social-auth ([list below](#work-in-other-projects))
+- Nine pull requests merged in other people's projects (code and docs, counting a fix and its docs page as one): postgres.js, pgqueuer, graphile/worker and python-social-auth ([list below](#work-in-other-projects))
 - Two packages on npm: [exactly-once-webhooks](https://www.npmjs.com/package/exactly-once-webhooks) and [pg-fault-proxy](https://www.npmjs.com/package/pg-fault-proxy)
 
 ## What I do
 
-**Agent tooling:** agents that keep a person in the loop for any tool marked as a write.<br>
 **Takeovers:** inherit a production app with real users and payments, keep it up, then own it end to end.<br>
-**Hardening:** payment ledgers, credential rotation, access control and personal data.
+**Hardening:** payment ledgers, credential rotation, access control and personal data.<br>
+**AI agents:** lookups run on their own, changes wait for a person.
 
 <table>
 <tr><td><code>money</code></td><td>Append-only. A correction is a reversal row, never an edit.</td></tr>
@@ -37,6 +37,10 @@ Fixed-price Postgres and payments reliability review: [shadowvivo.com/reliabilit
 </table>
 
 ## Featured
+
+**[reliability-review-sample](https://github.com/joshuavivo/reliability-review-sample)**: what a client gets from my Postgres and payments review, on an invented app. It shows a customer charged twice, a wallet credited twice and a supplier paid twice, each made to happen against a real database.
+
+**[approval-desk](https://github.com/joshuavivo/approval-desk)**: an AI support agent that looks things up freely, while every refund and reply waits for a person to approve it. The README has a short recording and says how often a small local model got it wrong.
 
 **[exactly-once-webhooks](https://github.com/joshuavivo/exactly-once-webhooks)**: process a payment webhook once, even when the provider delivers it twice or two copies race. Postgres, Redis and in-memory stores held to one shared contract test, no runtime dependencies, on npm with provenance. Start with its [payment-path example](https://github.com/joshuavivo/exactly-once-webhooks/tree/main/examples/payment-path): signature check, process once, an append-only ledger row in the same Postgres transaction, dead letter, a test for each step.
 
@@ -62,7 +66,7 @@ Credited: a bug I found in someone else's psycopg pull request, fixed in commit 
 
 ## About this profile
 
-Client work stays private, so the public history here starts in November 2026. I design and direct this work; AI coding tools (mainly Claude) write much of the code, and tests, CI and review hold it to the design. My comments on other projects say when Claude ran the checks.
+Client work stays private, so the public history here starts in November 2026. I design, direct and build this work with AI coding tools (mainly Claude). My comments on other projects say when Claude ran the checks.
 
 Try it live: [shadowvivo.com](https://shadowvivo.com), the [support portal demo](https://shadowvivo.com/support-demo/) and [AI demos](https://app.shadowvivo.com/ai) with no signup.
 
