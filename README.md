@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts. Payments, auth, data and AI agents." width="100%">
+<img src="banner.svg" alt="Joshua Vivo, founder, Shadow Vivo LLC. I take over live software and harden the risky parts. Payments, auth, data and AI agents." width="100%">
 </picture>
 </p>
 
@@ -14,47 +14,44 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=3fb68b"><img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-f6f4ef?style=for-the-badge&logo=cloudflare&logoColor=1f8a70"></picture>
 </p>
 
-I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). People bring me a web app that already has real users and real money moving through it, and I keep it running while I harden the risky parts. I also build AI agents that can look things up on their own but wait for a person before a tool that changes something runs.
+**I take over web apps that already have real users and real money in them, keep them running, and fix the risky parts.** I also build AI agents that ask a person before they run a tool that changes something.
 
-Fixed-price Postgres and payments reliability review: [shadowvivo.com/reliability-review](https://shadowvivo.com/reliability-review/) · [sample report](https://github.com/joshuavivo/reliability-review-sample) · [josh@shadowvivo.com](mailto:josh@shadowvivo.com)
+[Shadow Vivo LLC](https://shadowvivo.com), Connecticut · [josh@shadowvivo.com](mailto:josh@shadowvivo.com) · [Fixed-price payments and Postgres review](https://shadowvivo.com/reliability-review/)
 
-**Track record**
-- Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)); one client hired me five times in a row, from a live-app takeover to retainer work after launch
-- Nine pull requests merged in other people's projects (code and docs, counting a fix and its docs page as one): postgres.js, pgqueuer, graphile/worker and python-social-auth ([list below](#work-in-other-projects))
-- Two packages on npm: [exactly-once-webhooks](https://www.npmjs.com/package/exactly-once-webhooks) and [pg-fault-proxy](https://www.npmjs.com/package/pg-fault-proxy)
+- **Top Rated Plus on Upwork:** 100% Job Success, 5.0 on all 4 rated client reviews ([profile](https://www.upwork.com/freelancers/joshuav68))
+- **Nine pull requests merged** in other people's projects ([list](#work-in-other-projects))
+- **Two packages on npm:** [exactly-once-webhooks](https://www.npmjs.com/package/exactly-once-webhooks) and [pg-fault-proxy](https://www.npmjs.com/package/pg-fault-proxy)
 
-## What I do
+## See it work
 
-**Takeovers:** inherit a production app with real users and payments, keep it up, then own it end to end.<br>
-**Hardening:** payment ledgers, credential rotation, access control and personal data.<br>
-**AI agents:** lookups run on their own, changes wait for a person.
+<a href="https://github.com/joshuavivo/approval-desk"><img alt="approval-desk: a refund request outside the return window is denied, then one inside it is approved" src="https://raw.githubusercontent.com/joshuavivo/approval-desk/main/docs/demo.gif" width="100%"></a>
 
-<table>
-<tr><td><code>money</code></td><td>Append-only. A correction is a reversal row, never an edit.</td></tr>
-<tr><td><code>shipping</code></td><td>Nothing is "live" until the running site proves it.</td></tr>
-<tr><td><code>bugs</code></td><td>Reproduce it, find the cause, change one thing.</td></tr>
-<tr><td><code>agents</code></td><td>Reads and drafts are free. Writes wait for a human yes.</td></tr>
-</table>
+*[approval-desk](https://github.com/joshuavivo/approval-desk): an AI agent answers a made-up shop's support inbox. A person signs every refund and reply. The recording is edited: the wait for the model is cut and captions are added.*
 
-## Featured
+## Projects
 
-**[reliability-review-sample](https://github.com/joshuavivo/reliability-review-sample)**: what a client gets from my Postgres and payments review, on an invented app. It shows a customer charged twice, a wallet credited twice and a supplier paid twice, each made to happen against a real database.
+Each one opens with a short recording.
 
-**[approval-desk](https://github.com/joshuavivo/approval-desk)**: an AI support agent that looks things up freely, while every refund and reply waits for a person to approve it. The README has a short recording and says how often a small local model got it wrong.
+| Payments and data | |
+|---|---|
+| [reliability-review-sample](https://github.com/joshuavivo/reliability-review-sample) | What a client gets from my review, on a made-up shop: a customer charged twice, and how |
+| [exactly-once-webhooks](https://github.com/joshuavivo/exactly-once-webhooks) | A payment webhook arrives five times. The customer is credited once. |
+| [pg-fault-proxy](https://github.com/joshuavivo/pg-fault-proxy) | Breaks the database connection on purpose, so a test can show what your app does |
+| [append-only-ledger](https://github.com/joshuavivo/append-only-ledger) | Payment records the database refuses to edit or delete. Mistakes are reversed. |
+| [webhook-crm-alert](https://github.com/joshuavivo/webhook-crm-alert) | Gets a payment to the CRM and the team chat, and picks up where it stopped if one was down |
 
-**[exactly-once-webhooks](https://github.com/joshuavivo/exactly-once-webhooks)**: process a payment webhook once, even when the provider delivers it twice or two copies race. Postgres, Redis and in-memory stores held to one shared contract test, no runtime dependencies, on npm with provenance. Start with its [payment-path example](https://github.com/joshuavivo/exactly-once-webhooks/tree/main/examples/payment-path): signature check, process once, an append-only ledger row in the same Postgres transaction, dead letter, a test for each step.
-
-**[pg-fault-proxy](https://github.com/joshuavivo/pg-fault-proxy)**: sits between a test and Postgres and breaks the connection on purpose (refuse, go silent, cut, delay, stall), so you can see what your code does when the database goes away. On npm, no runtime dependencies; its README lists its limits.
-
-<table>
-<tr><td><a href="https://github.com/joshuavivo/ai-built-app-teardown">ai-built-app-teardown</a></td><td>A fictional AI-built app, audited: nine vulnerabilities, each with an exploit test and a fix.</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/agent-permission-gate">agent-permission-gate</a></td><td>Reads run, writes wait for a person, and an agent that obeys injected text still can't approve one (tested; see its Limits).</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/crew-demo">crew-demo</a></td><td>A lead agent plans, three specialists work, nothing is sent until an approval step passes (scripted model by default).</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/append-only-ledger">append-only-ledger</a></td><td>Rows are never edited: triggers block updates and deletes, corrections are reversal rows, a hash chain catches tampering.</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/webhook-crm-alert">webhook-crm-alert</a></td><td>Payment webhook to CRM to chat alert, built for bad signatures, duplicates, retries and dead letters.</td></tr>
-</table>
+| AI and security | |
+|---|---|
+| [agent-permission-gate](https://github.com/joshuavivo/agent-permission-gate) | A file says "already approved". The agent still has to ask a person. |
+| [crew-demo](https://github.com/joshuavivo/crew-demo) | A small team of agents that plans, checks its work and asks first (scripted model) |
+| [ai-built-app-teardown](https://github.com/joshuavivo/ai-built-app-teardown) | Nine planted holes in a made-up app, each one proven and fixed |
 
 ## Work in other projects
+
+Nine merged pull requests, code and docs, counting a fix and its docs page as one. Several have a before and after you can run in [postgres-repro-cases](https://github.com/joshuavivo/postgres-repro-cases).
+
+<details>
+<summary><b>See the list</b></summary>
 
 Merged:
 - **postgres.js** [#1345](https://github.com/porsager/postgres/pull/1345) (cancel a waiting `sql.begin`/`sql.reserve`), [#1359](https://github.com/porsager/postgres/pull/1359) (`unlisten()` while disconnected; the maintainer's broader fix replaced my change, my test is in 4.2.0), [#1386](https://github.com/porsager/postgres/pull/1386) (clear `sql.batch` errors, in 4.3.0)
@@ -63,6 +60,8 @@ Merged:
 - **python-social-auth** [social-core #2334](https://github.com/python-social-auth/social-core/pull/2334) (OpenID state now expires, in 7.4.0, with its docs page [social-docs #667](https://github.com/python-social-auth/social-docs/pull/667)), [social-docs #680](https://github.com/python-social-auth/social-docs/pull/680) (partial pipeline docs), [social-core #2377](https://github.com/python-social-auth/social-core/pull/2377) (the Fence backend honours `OIDC_ENDPOINT`)
 
 Credited: a bug I found in someone else's psycopg pull request, fixed in commit [7719a0d5](https://github.com/psycopg/psycopg/commit/7719a0d5) ("Reported by @joshuavivo in #1467"), and an [agenda](https://github.com/agenda/agenda/pull/1827) fix (someone else's pull request) that credits the issue reporter and me for the diagnosis and the compare-and-set idea. Each postgres.js and pgqueuer fix has a before/after script in [postgres-repro-cases](https://github.com/joshuavivo/postgres-repro-cases).
+
+</details>
 
 ## About this profile
 

@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Joshua Vivo, founder, Shadow Vivo LLC. I take over live software and harden the risky parts.">
   <defs><clipPath id="r"><rect width="1200" height="400" rx="20"/></clipPath></defs>
   <g clip-path="url(#r)">
     <rect width="1200" height="400" fill="#161b22"/>
     <rect x="0" y="0" width="10" height="400" fill="#3fb68b"/>
     <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="19.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
     <g font-family="Inter, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="70" y="100" font-size="23" font-weight="700" letter-spacing="3" fill="#3fb68b">SOFTWARE ENGINEER  ·  SHADOW VIVO LLC</text>
+      <text x="70" y="100" font-size="23" font-weight="700" letter-spacing="3" fill="#3fb68b">FOUNDER  ·  SHADOW VIVO LLC</text>
       <text x="66" y="204" font-size="96" font-weight="800" letter-spacing="-3" fill="#e6edf3">Joshua Vivo</text>
       <text x="70" y="270" font-size="37" font-weight="600" letter-spacing="-0.5" fill="#e6edf3">I take over live software and <tspan fill="#3fb68b">harden the risky parts.</tspan></text>
       <circle cx="80" cy="326" r="8" fill="#3fb68b"/>
