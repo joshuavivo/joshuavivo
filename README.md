@@ -1,56 +1,51 @@
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-<img src="banner.svg" alt="Joshua Vivo, software engineer, Shadow Vivo LLC. I take over live software and harden the risky parts. Agent tooling, payments, auth and data." width="100%">
-</picture>
-</p>
+<a href="https://shadowvivo.com"><img src="cards/banner.gif" alt="Joshua Vivo, founder, Shadow Vivo. AI that does the busywork. Software that survives launch. Websites made to win customers. The drawing shows a shop serving customers while its machinery is being repaired." width="100%"></a>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TypeScript-21262d?style=for-the-badge&logo=typescript&logoColor=3fb68b"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-f6f4ef?style=for-the-badge&logo=typescript&logoColor=1f8a70"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/React-21262d?style=for-the-badge&logo=react&logoColor=3fb68b"><img alt="React" src="https://img.shields.io/badge/React-f6f4ef?style=for-the-badge&logo=react&logoColor=1f8a70"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Node.js-21262d?style=for-the-badge&logo=nodedotjs&logoColor=3fb68b"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-f6f4ef?style=for-the-badge&logo=nodedotjs&logoColor=1f8a70"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Postgres-21262d?style=for-the-badge&logo=postgresql&logoColor=3fb68b"><img alt="Postgres" src="https://img.shields.io/badge/Postgres-f6f4ef?style=for-the-badge&logo=postgresql&logoColor=1f8a70"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Python-21262d?style=for-the-badge&logo=python&logoColor=3fb68b"><img alt="Python" src="https://img.shields.io/badge/Python-f6f4ef?style=for-the-badge&logo=python&logoColor=1f8a70"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Cloudflare-21262d?style=for-the-badge&logo=cloudflare&logoColor=3fb68b"><img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-f6f4ef?style=for-the-badge&logo=cloudflare&logoColor=1f8a70"></picture>
+<a href="https://app.shadowvivo.com/ai"><img src="cards/service-ai.gif" alt="AI agents: they do the work, you approve it." width="32%"></a>
+<a href="https://shadowvivo.com/software"><img src="cards/service-takeovers.gif" alt="App takeovers: your developer left? I step in." width="32%"></a>
+<a href="https://shadowvivo.com/websites"><img src="cards/service-websites.gif" alt="Websites: built to bring in customers." width="32%"></a>
 </p>
 
-I'm a software engineer in Connecticut and I run [Shadow Vivo LLC](https://shadowvivo.com). I build agent tooling that keeps a person in the loop for any tool marked as a write. People also bring me a web app that already has real users and real money moving through it, and I keep it running while I harden the risky parts.
+- ⭐ **Top Rated Plus on Upwork:** 100% Job Success, 5.0 on all 4 rated client reviews ([profile](https://www.upwork.com/freelancers/joshuav68)). One client hired me five times in a row, from a live-app takeover to retainer work
+- 🔧 **Nine pull requests merged** in other people's projects ([see them](#work-in-other-projects))
+- 📦 **Two packages on npm:** [exactly-once-webhooks](https://www.npmjs.com/package/exactly-once-webhooks) and [pg-fault-proxy](https://www.npmjs.com/package/pg-fault-proxy)
 
-Fixed-price Postgres and payments reliability review: [shadowvivo.com/reliability-review](https://shadowvivo.com/reliability-review/) · [sample report](https://github.com/joshuavivo/reliability-review-sample) · [josh@shadowvivo.com](mailto:josh@shadowvivo.com)
+**Need a hand?** [josh@shadowvivo.com](mailto:josh@shadowvivo.com) · [Try the AI demos](https://app.shadowvivo.com/ai) · [Fixed-price payments and Postgres review](https://shadowvivo.com/reliability-review/)
 
-**Track record**
-- Top Rated Plus · 100% Job Success · 5.0 on all 4 rated client reviews ([Upwork](https://www.upwork.com/freelancers/joshuav68)); one client hired me five times in a row, from a live-app takeover to retainer work after launch
-- Nine pull requests merged in other people's projects (code and docs): postgres.js, pgqueuer, graphile/worker and python-social-auth ([list below](#work-in-other-projects))
-- Two packages on npm: [exactly-once-webhooks](https://www.npmjs.com/package/exactly-once-webhooks) and [pg-fault-proxy](https://www.npmjs.com/package/pg-fault-proxy)
+## AI that asks first
 
-## What I do
+<a href="https://github.com/joshuavivo/approval-desk"><img alt="approval-desk: an AI agent answers a made-up shop's inbox. A refund outside the return window is denied, then one inside it is approved." src="https://raw.githubusercontent.com/joshuavivo/approval-desk/main/docs/demo.gif" width="100%"></a>
 
-**Agent tooling:** agents that keep a person in the loop for any tool marked as a write.<br>
-**Takeovers:** inherit a production app with real users and payments, keep it up, then own it end to end.<br>
-**Hardening:** payment ledgers, credential rotation, access control and personal data.
+*[approval-desk](https://github.com/joshuavivo/approval-desk), running with a small local model on a made-up shop. The wait for the model is cut. Drawings and captions are added.*
 
-<table>
-<tr><td><code>money</code></td><td>Append-only. A correction is a reversal row, never an edit.</td></tr>
-<tr><td><code>shipping</code></td><td>Nothing is "live" until the running site proves it.</td></tr>
-<tr><td><code>bugs</code></td><td>Reproduce it, find the cause, change one thing.</td></tr>
-<tr><td><code>agents</code></td><td>Reads and drafts are free. Writes wait for a human yes.</td></tr>
-</table>
+<p align="center">
+<a href="https://github.com/joshuavivo/crew-demo"><img src="cards/crew-demo.gif" alt="crew-demo: AI agents do the work. A scripted demo crew that asks before it sends." width="410"></a>
+<a href="https://github.com/joshuavivo/agent-permission-gate"><img src="cards/agent-permission-gate.gif" alt="agent-permission-gate: It's already approved! Is it? A file says yes and the agent still has to ask a person." width="410"></a>
+</p>
 
-## Featured
+## Money handling, tested
 
-**[exactly-once-webhooks](https://github.com/joshuavivo/exactly-once-webhooks)**: process a payment webhook once, even when the provider delivers it twice or two copies race. Postgres, Redis and in-memory stores held to one shared contract test, no runtime dependencies, on npm with provenance. Start with its [payment-path example](https://github.com/joshuavivo/exactly-once-webhooks/tree/main/examples/payment-path): signature check, process once, an append-only ledger row in the same Postgres transaction, dead letter, a test for each step.
+Click a picture. Each project opens with a short recording.
 
-**[pg-fault-proxy](https://github.com/joshuavivo/pg-fault-proxy)**: sits between a test and Postgres and breaks the connection on purpose (refuse, go silent, cut, delay, stall), so you can see what your code does when the database goes away. On npm, no runtime dependencies; its README lists its limits.
-
-<table>
-<tr><td><a href="https://github.com/joshuavivo/ai-built-app-teardown">ai-built-app-teardown</a></td><td>A fictional AI-built app, audited: nine vulnerabilities, each with an exploit test and a fix.</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/agent-permission-gate">agent-permission-gate</a></td><td>Reads run, writes wait for a person, and an agent that obeys injected text still can't approve one (tested; see its Limits).</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/crew-demo">crew-demo</a></td><td>A lead agent plans, three specialists work, nothing is sent until an approval step passes (scripted model by default).</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/append-only-ledger">append-only-ledger</a></td><td>Rows are never edited: triggers block updates and deletes, corrections are reversal rows, a hash chain catches tampering.</td></tr>
-<tr><td><a href="https://github.com/joshuavivo/webhook-crm-alert">webhook-crm-alert</a></td><td>Payment webhook to CRM to chat alert, built for bad signatures, duplicates, retries and dead letters.</td></tr>
-</table>
+<p align="center">
+<a href="https://github.com/joshuavivo/reliability-review-sample"><img src="cards/reliability-review-sample.gif" alt="reliability-review-sample: One order, charged twice. What a client gets from my review, on a made-up shop." width="410"></a>
+<a href="https://github.com/joshuavivo/exactly-once-webhooks"><img src="cards/exactly-once-webhooks.gif" alt="exactly-once-webhooks: One payment, sent five times. Five copies arrive and one does the work." width="410"></a>
+<a href="https://github.com/joshuavivo/ai-built-app-teardown"><img src="cards/ai-built-app-teardown.gif" alt="ai-built-app-teardown: Looks finished, anyone can walk in. Nine planted holes, each proven and fixed." width="410"></a>
+<a href="https://github.com/joshuavivo/pg-fault-proxy"><img src="cards/pg-fault-proxy.gif" alt="pg-fault-proxy: The connection dies mid-payment. Cuts the database line on purpose, to test your app." width="410"></a>
+<a href="https://github.com/joshuavivo/append-only-ledger"><img src="cards/append-only-ledger.gif" alt="append-only-ledger: Try to erase a payment. Payment records that refuse edits and deletes." width="410"></a>
+<a href="https://github.com/joshuavivo/webhook-crm-alert"><img src="cards/webhook-crm-alert.gif" alt="webhook-crm-alert: A customer pays while the chat app is down. The event is kept, so the alert can go out later." width="410"></a>
+</p>
 
 ## Work in other projects
+
+<p align="center">
+<a href="https://github.com/joshuavivo/postgres-repro-cases"><img src="cards/postgres-repro-cases.gif" alt="postgres-repro-cases: Watch the old version break. Postgres library bugs I helped fix, before and after." width="410"></a>
+</p>
+
+Nine merged pull requests, code and docs, counting a fix and its docs page as one.
+
+<details>
+<summary><b>See all nine</b></summary>
 
 Merged:
 - **postgres.js** [#1345](https://github.com/porsager/postgres/pull/1345) (cancel a waiting `sql.begin`/`sql.reserve`), [#1359](https://github.com/porsager/postgres/pull/1359) (`unlisten()` while disconnected; the maintainer's broader fix replaced my change, my test is in 4.2.0), [#1386](https://github.com/porsager/postgres/pull/1386) (clear `sql.batch` errors, in 4.3.0)
@@ -60,14 +55,16 @@ Merged:
 
 Credited: a bug I found in someone else's psycopg pull request, fixed in commit [7719a0d5](https://github.com/psycopg/psycopg/commit/7719a0d5) ("Reported by @joshuavivo in #1467"), and an [agenda](https://github.com/agenda/agenda/pull/1827) fix (someone else's pull request) that credits the issue reporter and me for the diagnosis and the compare-and-set idea. Each postgres.js and pgqueuer fix has a before/after script in [postgres-repro-cases](https://github.com/joshuavivo/postgres-repro-cases).
 
-## About this profile
+</details>
 
-Client work stays private, so the public history here starts in November 2026. I design and direct this work; AI coding tools (mainly Claude) write much of the code, and tests, CI and review hold it to the design. My comments on other projects say when Claude ran the checks.
+## About
 
-Try it live: [shadowvivo.com](https://shadowvivo.com), the [support portal demo](https://shadowvivo.com/support-demo/) and [AI demos](https://app.shadowvivo.com/ai) with no signup.
+Client work stays private, so the public history here starts in November 2026. I design, direct and build this work with AI coding tools (mainly Claude). My comments on other projects say when Claude ran the checks. The drawings are AI-generated.
+
+**Stack:** TypeScript, React, Node.js, Postgres, Python, Cloudflare.
 
 <p align="center">
-<a href="https://shadowvivo.com"><img alt="shadowvivo.com" src="https://img.shields.io/badge/shadowvivo.com-1f8a70?style=for-the-badge"></a>
+<a href="https://shadowvivo.com"><img alt="shadowvivo.com" src="https://img.shields.io/badge/shadowvivo.com-5b2c83?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/joshuavivo/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-21262d?style=for-the-badge"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-f6f4ef?style=for-the-badge"></picture></a>
 <a href="https://x.com/JvivoEng"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/X-21262d?style=for-the-badge"><img alt="X" src="https://img.shields.io/badge/X-f6f4ef?style=for-the-badge"></picture></a>
 <a href="mailto:josh@shadowvivo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/josh@shadowvivo.com-21262d?style=for-the-badge"><img alt="Email" src="https://img.shields.io/badge/josh@shadowvivo.com-f6f4ef?style=for-the-badge"></picture></a>
